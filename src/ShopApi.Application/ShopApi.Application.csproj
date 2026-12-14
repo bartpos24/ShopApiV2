@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Application: przypadki użycia, porty (interfejsy), DTO, walidacja. Zna tylko Domain. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\ShopApi.Domain\ShopApi.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

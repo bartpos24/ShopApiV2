@@ -1,0 +1,5 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Domain: encje i reguły domenowe. Brak zależności od innych projektów i pakietów. -->
+
+</Project>

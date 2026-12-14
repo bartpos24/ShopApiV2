@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Infrastructure: implementacje portów (EF Core, Identity, OpenFoodFacts, zegar). Zna Application. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\ShopApi.Application\ShopApi.Application.csproj" />
+  </ItemGroup>
+
+</Project>
