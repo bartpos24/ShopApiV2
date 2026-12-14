@@ -32,4 +32,4 @@ API REST dla aplikacji sklepowej i inwentaryzacyjnej. .NET 10, ASP.NET Core, EF 
 ## Baza danych
 
 - Schemat zmieniamy wyłącznie migracjami EF Core.
-- Nazewnictwo: liczba pojedyncza, PascalCase, `decimal(18,4)` dla kwot, `datetime2` dla czasu UTC, `NOT NULL` domyślnie.
+- Nazewnictwo: tabele w liczbie mnogiej (`Products`, `InventoryPositions`), klasy encji w liczbie pojedynczej, PascalCase, `decimal(18,4)` dla kwot, `datetime2` dla czasu UTC, `NOT NULL` domyślnie.
