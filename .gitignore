@@ -76,3 +76,10 @@ appsettings.*.local.json
 coverage/
 *.coverage
 *.coveragexml
+
+# Poufna dokumentacja projektowa (nie publikujemy)
+docs/db/
+docs/SETUP.md
+
+# Skrypty narzędziowe do przeglądu przed publikacją
+tools/
