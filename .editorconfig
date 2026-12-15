@@ -49,3 +49,7 @@ dotnet_naming_style.underscore_camel.capitalization = camel_case
 [tests/**.cs]
 # Nazwy testów w stylu Metoda_Scenariusz_Wynik
 dotnet_diagnostic.CA1707.severity = none
+
+[**/Migrations/*.cs]
+# Migracje generuje EF Core. Nie poprawiamy ich ręcznie, więc analizatory je pomijają.
+generated_code = true
