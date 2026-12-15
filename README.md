@@ -47,6 +47,17 @@ dotnet test
 
 Sekretów (klucze, hasła) nigdy nie zapisujemy w repozytorium ani w plikach `appsettings`.
 
+## Migracje bazy danych
+
+Schemat bazy `ShopV2` zmieniamy wyłącznie migracjami EF Core, uruchamianymi ręcznie kontem z uprawnieniami do zmiany struktury (konto używane przez API ma tylko prawa do odczytu i zapisu danych).
+
+```powershell
+dotnet tool restore                      # jednorazowo: instaluje dotnet-ef z dotnet-tools.json
+dotnet ef migrations list --project src\ShopApi.Infrastructure --startup-project src\ShopApi.Api
+```
+
+Connection stringi trzymamy w User Secrets: `ConnectionStrings:ShopDatabase` (API) i `ConnectionStrings:ShopDatabaseMigrator` (migracje). Migracje powstają w projekcie `ShopApi.Infrastructure`.
+
 ## Bezpieczeństwo
 
 Zgłaszanie podatności: [SECURITY.md](SECURITY.md).

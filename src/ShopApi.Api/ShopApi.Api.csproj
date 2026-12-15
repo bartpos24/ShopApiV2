@@ -12,6 +12,14 @@
              CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
   </ItemGroup>
 
+  <!-- Narzędzia migracji (dotnet ef). Tylko na czas projektowania, nie trafia do publikacji. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\ShopApi.Application\ShopApi.Application.csproj" />
     <ProjectReference Include="..\ShopApi.Infrastructure\ShopApi.Infrastructure.csproj" />
