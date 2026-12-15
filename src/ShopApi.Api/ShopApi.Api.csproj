@@ -6,6 +6,12 @@
     <UserSecretsId>shopapi-api-5b0b3a42-6d0f-4c1e-9a53-2f4e7c1d8a10</UserSecretsId>
   </PropertyGroup>
 
+  <!-- Szablony konfiguracji służą tylko deweloperom, nie trafiają do publikacji. -->
+  <ItemGroup>
+    <Content Update="appsettings.template.json;appsettings.Development.template.json"
+             CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\ShopApi.Application\ShopApi.Application.csproj" />
     <ProjectReference Include="..\ShopApi.Infrastructure\ShopApi.Infrastructure.csproj" />

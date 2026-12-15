@@ -77,6 +77,12 @@ coverage/
 *.coverage
 *.coveragexml
 
+# Lokalna konfiguracja aplikacji. W repozytorium tylko pliki *.template.json
+appsettings.json
+appsettings.Development.json
+appsettings.Staging.json
+appsettings.Production.json
+
 # Poufna dokumentacja projektowa (nie publikujemy)
 docs/db/
 docs/SETUP.md
