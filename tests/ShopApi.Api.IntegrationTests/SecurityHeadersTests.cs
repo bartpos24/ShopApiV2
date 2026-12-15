@@ -6,8 +6,8 @@ using Microsoft.Extensions.Diagnostics.HealthChecks;
 
 namespace ShopApi.Api.IntegrationTests;
 
-public sealed class SecurityHeadersTests(WebApplicationFactory<Program> factory)
-    : IClassFixture<WebApplicationFactory<Program>>
+public sealed class SecurityHeadersTests(ShopApiFactory factory)
+    : IClassFixture<ShopApiFactory>
 {
     [Fact]
     public async Task Response_ContainsSecurityHeaders()

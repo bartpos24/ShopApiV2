@@ -7,8 +7,8 @@ using Microsoft.Extensions.Diagnostics.HealthChecks;
 
 namespace ShopApi.Api.IntegrationTests;
 
-public sealed class ErrorHandlingTests(WebApplicationFactory<Program> factory)
-    : IClassFixture<WebApplicationFactory<Program>>
+public sealed class ErrorHandlingTests(ShopApiFactory factory)
+    : IClassFixture<ShopApiFactory>
 {
     private const string InternalDetail = "secret-internal-detail";
 

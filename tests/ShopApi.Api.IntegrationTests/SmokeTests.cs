@@ -1,10 +1,9 @@
 using System.Net;
-using Microsoft.AspNetCore.Mvc.Testing;
 
 namespace ShopApi.Api.IntegrationTests;
 
-public sealed class SmokeTests(WebApplicationFactory<Program> factory)
-    : IClassFixture<WebApplicationFactory<Program>>
+public sealed class SmokeTests(ShopApiFactory factory)
+    : IClassFixture<ShopApiFactory>
 {
     [Fact]
     public async Task Get_Health_ReturnsHealthy()

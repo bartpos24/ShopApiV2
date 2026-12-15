@@ -5,8 +5,8 @@ using Microsoft.Extensions.Options;
 
 namespace ShopApi.Api.IntegrationTests;
 
-public sealed class RateLimitingTests(WebApplicationFactory<Program> factory)
-    : IClassFixture<WebApplicationFactory<Program>>
+public sealed class RateLimitingTests(ShopApiFactory factory)
+    : IClassFixture<ShopApiFactory>
 {
     [Fact]
     public async Task RequestsOverLimit_ReturnTooManyRequestsWithProblemDetails()

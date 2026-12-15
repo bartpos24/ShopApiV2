@@ -3,6 +3,10 @@
   <!-- Infrastructure: implementacje portów (EF Core, Identity, OpenFoodFacts, zegar). Zna Application. -->
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\ShopApi.Application\ShopApi.Application.csproj" />
   </ItemGroup>
 

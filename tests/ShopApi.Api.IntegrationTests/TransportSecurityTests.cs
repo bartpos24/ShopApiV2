@@ -6,8 +6,8 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace ShopApi.Api.IntegrationTests;
 
-public sealed class TransportSecurityTests(WebApplicationFactory<Program> factory)
-    : IClassFixture<WebApplicationFactory<Program>>
+public sealed class TransportSecurityTests(ShopApiFactory factory)
+    : IClassFixture<ShopApiFactory>
 {
     [Fact]
     public async Task HttpRequest_IsRedirectedToHttps()
